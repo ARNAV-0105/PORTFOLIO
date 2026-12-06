@@ -10,7 +10,7 @@ const Section1 = () => {
         <div>
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center pt-12">
            {[0, 1, 2, 3].map((i) => (
-              <span key={i} className="select-none whitespace-nowrap font-black uppercase leading-[0.88] tracking-tighter text-white/95 text-[clamp(4rem,13.5vw,12rem)]">
+              <span key={i} className="select-none whitespace-nowrap font-black uppercase leading-[0.88] tracking-tighter text-[#C81E3A] text-[clamp(4rem,13.5vw,12rem)]">
                 ARNAV
               </span>
             ))}
@@ -24,7 +24,7 @@ const Section1 = () => {
         />
         </div>
         <div className="absolute bottom-5 left-5 z-30 max-w-xs sm:left-10">
-          <p className="text-xs font-medium uppercase tracking-[0.2em] text-neutral-400">
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#C81E3A]">
             Full Stack Developer
           </p>
           <h1 className="mt-1 text-xl font-semibold text-[#F2EFEF]">
@@ -36,14 +36,14 @@ const Section1 = () => {
           </p>
         </div>
         <div className='absolute bottom-5 right-6 z-30 max-w-xl flex flex-col gap-3'>
-          <div className=' border w-10 h-10 flex justify-center items-center'>
+          <div className=' border w-10 h-10 flex justify-center items-center hover:bg-[#262024]'>
             <a href="https://github.com/ARNAV-0105" target='blank'>
-              <RiGithubFill color="rgba(255,255,255,1)" size={36}  />
+              <RiGithubFill color="rgba(200,30,58,1)" size={36}  />
             </a>
           </div>
-          <div className='border w-10 h-10 flex justify-center items-center'>
+          <div className='border w-10 h-10 flex justify-center items-center hover:bg-[#262024]'>
             <a href="https://www.linkedin.com/in/arnavxsharma015/" target='blank'>
-              <RiLinkedinBoxFill size={36} color="rgba(255,255,255,1)" />
+              <RiLinkedinBoxFill size={36} color="rgba(200,30,58,1)" />
             </a>
           </div>
         </div>

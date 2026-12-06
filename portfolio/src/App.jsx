@@ -8,7 +8,6 @@ import Footer from './components/Footer'
 const App = () => {
   return (
     <div className='h-screen w-full'>
-      {/* Navbar */}
       <Navbar/>
       <Section1/>
       <Section2/>
