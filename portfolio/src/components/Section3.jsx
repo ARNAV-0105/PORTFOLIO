@@ -47,7 +47,7 @@ const Section3 = () => {
                     <p className="font-mono text-lg font-bold text-white">
                       {metric.score}
                     </p>
-                    <p className="mt-0.5 text-[10px] uppercase tracking-wider text-neutral-500">
+                    <p className="mt-0.5 text-[10px] uppercase tracking-wider text-white">
                       {metric.label}
                     </p>
                   </div>
@@ -95,7 +95,7 @@ const Section3 = () => {
 
               <div className="mt-5 flex items-center gap-5 text-xs font-medium">
                 <a
-                  href="https://github.com/yourusername/portfolio"
+                  href="https://github.com/ARNAV-0105/PORTFOLIO"
                   target="_blank"
                   rel="noreferrer"
                   className="text-white underline decoration-white/30 underline-offset-4 transition hover:decoration-white"
@@ -181,7 +181,7 @@ const Section3 = () => {
 
               <div className="mt-5 flex items-center gap-5 text-xs font-medium">
                 <a
-                  href="https://github.com/yourusername"
+                  href="https://github.com/ARNAV-0105"
                   target="_blank"
                   rel="noreferrer"
                   className="text-white underline decoration-white/30 underline-offset-4 transition hover:decoration-white"

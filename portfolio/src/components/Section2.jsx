@@ -4,19 +4,19 @@ const certificates = [
   {
     name: 'AWS Certified Solutions Architect',
     issuer: 'Amazon Web Services',
-    image: '/images/Certificates/aws.png',
+    image: '/images/Certificates/aws.webp',
     verifyUrl: 'https://aws.amazon.com/verification',
   },
   {
     name: 'Google IT Support Professional',
     issuer: 'Google • Coursera',
-    image: '/images/Certificates/itsupp.png',
+    image: '/images/Certificates/itsupp.webp',
     verifyUrl: 'https://www.credly.com/go/8ztVbEVO',
   },
   {
     name: 'The Bits and Bytes of Computer Networking',
     issuer: 'Google • Coursera',
-    image: '/images/Certificates/bnb.png',
+    image: '/images/Certificates/bnb.webp',
     verifyUrl: 'https://coursera.org/verify/18PDTNPA6UVP',
   },
 ]
@@ -66,7 +66,7 @@ const Section2 = () => {
           <div className="flex flex-col gap-5 lg:col-span-6">
             {/* 1. Engineering Focus */}
             <div className="rounded-2xl border border-white/10 bg-[#91888C]/30 p-6 transition hover:border-white/25">
-              <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C81E3A]">
+              <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#FF4D6D]">
                 Engineering Focus
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-neutral-300">
@@ -103,7 +103,7 @@ const Section2 = () => {
 
             {/* 3. Beyond Code */}
             <div className="rounded-2xl border border-white/10 bg-[#91888C]/30 p-6 transition hover:border-white/25">
-              <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C81E3A]">
+              <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#FF4D6D]">
                 Beyond Code
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-neutral-300">
@@ -125,7 +125,7 @@ const Section2 = () => {
               <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#F2EFEF]">
                 Certificates
               </h3>
-              <span className="font-mono text-xs text-neutral-500">
+              <span className="font-mono text-xs text-white">
                 0{activeIndex + 1} / 0{certificates.length}
               </span>
             </div>
@@ -168,7 +168,7 @@ const Section2 = () => {
               <h4 className="mt-4 text-lg font-semibold text-white">
                 {currentCert.name}
               </h4>
-              <p className="mt-1 text-xs text-neutral-400">
+              <p className="mt-1 text-xs text-white">
                 {currentCert.issuer}
               </p>
 
@@ -176,7 +176,7 @@ const Section2 = () => {
                 href={currentCert.verifyUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-neutral-300 underline decoration-white/30 underline-offset-4 transition hover:text-white hover:decoration-white"
+                className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-white underline decoration-white/30 underline-offset-4 transition hover:text-white hover:decoration-white"
               >
                 Verify Credential
               </a>

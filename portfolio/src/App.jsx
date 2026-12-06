@@ -7,11 +7,13 @@ import Footer from './components/Footer'
 
 const App = () => {
   return (
-    <div className='h-screen w-full'>
+    <div className='min-h-screen w-full bg-[#080708]'>
       <Navbar/>
-      <Section1/>
-      <Section2/>
-      <Section3/>
+      <main>
+        <Section1 />
+        <Section2 />
+        <Section3 />
+      </main>
       <Footer/>
     </div>
   )

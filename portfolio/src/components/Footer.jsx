@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-const EMAIL = 'arnavsh015gmail.com' // Replace with your email
+const EMAIL = 'arnavsh015@gmail.com' // Replace with your email
 
 const Footer = () => {
   const [copied, setCopied] = useState(false)
@@ -23,7 +23,7 @@ const Footer = () => {
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
             <div>
               <h2 className="text-3xl font-bold tracking-tight text-[#F2EFEF]">
-                Contact Us
+                Get in Touch
               </h2>
               <p className="mt-2 flex items-center gap-2 text-xs text-neutral-400">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
