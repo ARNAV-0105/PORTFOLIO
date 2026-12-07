@@ -54,7 +54,7 @@ const Section2 = () => {
     >
       <div className="mx-auto max-w-6xl">
         {/* Section Heading */}
-        <p className="text-xs font-medium uppercase tracking-[0.25em] text-neutral-500">
+        <p className="text-xs font-medium uppercase tracking-[0.25em] text-[#F2EFEF]">
          About
         </p>
         <h2 className="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">
@@ -69,7 +69,7 @@ const Section2 = () => {
               <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-[#FF4D6D]">
                 Engineering Focus
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-neutral-300">
+              <p className="mt-3 text-sm leading-relaxed text-[#F2EFEF]">
                 B.Tech CS undergrad at VIT Bhopal University focused on building responsive
                 full-stack applications, clean REST architectures, and
                 high-performance web experiences, combining cloud fundamentals
@@ -91,7 +91,7 @@ const Section2 = () => {
                     {group.items.map((skill) => (
                       <span
                         key={skill}
-                        className="rounded-md border border-white/10 bg-[#91888C]/50 px-2.5 py-1 text-xs text-neutral-200"
+                        className="rounded-md border border-white/10 bg-[#91888C]/50 px-2.5 py-1 text-xs text-[#F2EFEF]"
                       >
                         {skill}
                       </span>
@@ -146,7 +146,7 @@ const Section2 = () => {
             <div className="flex flex-col items-center text-center">
               <div
                 className="flex items-center gap-2"
-                role="tablist"
+                role="group"
                 aria-label="Certificate slides"
               >
                 {certificates.map((cert, idx) => (
@@ -155,14 +155,14 @@ const Section2 = () => {
                     type="button"
                     onClick={() => setActiveIndex(idx)}
                     aria-label={`View ${cert.name}`}
-                    aria-selected={idx === activeIndex}
+                    aria-current={idx === activeIndex ? 'true' : undefined}
                     className={`h-2 rounded-full transition-all duration-300 ${
                       idx === activeIndex
                         ? 'w-6 bg-white'
                         : 'w-2 bg-white/25 hover:bg-white/50'
                     }`}
                   />
-                ))}
+                  ))}
               </div>
 
               <h4 className="mt-4 text-lg font-semibold text-white">
