@@ -2,7 +2,7 @@ import React from 'react'
 
 const lighthouseMetrics = [
   { label: 'Performance', score: '98' }, // Update with real Vercel Lighthouse scores
-  { label: 'Accessibility', score: '100' },
+  { label: 'Accessibility', score: '96' },
   { label: 'Best Practices', score: '100' },
   { label: 'SEO', score: '100' },
 ]
